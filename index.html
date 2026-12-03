@@ -106,6 +106,8 @@ input:focus,select:focus,textarea:focus{border-color:var(--yellow);outline:none}
 .hint{font-size:14px;color:var(--muted);font-weight:400}
 footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:15px}
 footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+footer a.from{gap:10px}
+footer a.from img{height:56px;width:auto;display:block}
 /* desktop */
 @media (min-width:760px){
   .ctas{flex-direction:row;max-width:none;justify-content:center}
@@ -301,7 +303,7 @@ footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44
 </main>
 
 <footer>
-  <div class="wrap"><a href="https://shiranski.com/">מבית שירנסקי</a></div>
+  <div class="wrap"><a href="https://shiranski.com/" class="from">מבית <img src="shiranski-mearech.png" alt="שירנסקי מארח" width="70" height="56" loading="lazy" decoding="async"></a></div>
 </footer>
 
 <script>
