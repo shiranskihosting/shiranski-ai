@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>מדיניות פרטיות | שירנסקי.ai</title>
+<meta name="description" content="איזה מידע שירנסקי.ai אוסף בטופס הפנייה, למה, איפה הוא נשמר ואיך מבקשים לראות, לתקן או למחוק אותו.">
+<link rel="canonical" href="https://ai.shiranski.com/privacy">
+<meta name="theme-color" content="#1E1617">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/rubik-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(fonts/rubik-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(fonts/rubik-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{
+  --ink:#1E1617;--ink-2:#2A2021;--ink-3:#3A2F30;--cream:#F6F1EA;--muted:#B9AEA6;--yellow:#FFC933;--line:#3A2F30;
+  --radius:14px;--max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:dark}
+section{scroll-margin-top:16px}
+h1,h2{text-wrap:balance}
+a,button,summary,.tab{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:Rubik,system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--yellow)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:var(--yellow);color:var(--ink);padding:10px 14px;border-radius:8px;z-index:10}
+.skip:focus{inset-inline-start:8px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:clamp(26px,5vw,36px);color:var(--yellow);margin-bottom:24px}
+h3{font-size:19px;margin:28px 0 10px}
+p{margin:0 0 14px}
+/* hero */
+.hero{padding:24px 0 56px;text-align:center}
+.hero .logo{width:min(250px,64vw);height:auto;display:block;margin:0 auto 18px}
+@media (max-height:700px) and (max-width:500px){.hero .logo{width:min(190px,50vw)}.hero .sub{margin:8px 0 14px}.hero .lead{margin-bottom:18px;font-size:16px}}
+.hero h1{font-weight:400;color:var(--yellow);font-size:clamp(38px,10vw,64px);line-height:1.1}
+.hero h1 .en{display:block;direction:ltr}
+.hero .sub{font-size:clamp(19px,4.4vw,24px);margin:12px 0 22px}
+.hero .lead{max-width:640px;margin:0 auto 26px;text-align:start}
+.ctas{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:var(--radius);font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--yellow);cursor:pointer;font-family:inherit;transition:transform .15s,background-color .15s}
+.btn-primary{background:var(--yellow);color:var(--ink)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--yellow)}
+.btn-ghost:hover{background:rgba(255,201,51,.08)}
+.btn svg{width:22px;height:22px;flex:none}
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--ink-3);background:var(--ink-2);color:var(--cream);font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.panel[hidden]{display:none}
+.pains{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pains li{background:var(--ink-2);border-radius:var(--radius);padding:16px 18px;border-inline-start:4px solid var(--yellow)}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{display:block}
+.alt{margin-top:20px;background:var(--ink-2);border-radius:var(--radius);padding:16px 18px}
+/* cards */
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cards li{background:var(--ink-2);border-radius:var(--radius);padding:16px 18px}
+.cards b{display:block;color:var(--yellow);margin-bottom:2px}
+/* video */
+.video{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--ink-2);aspect-ratio:16/9;margin-top:8px}
+.video video{width:100%;height:100%;display:block;object-fit:cover}
+/* about */
+.about p{max-width:680px}
+.about .alice{color:var(--muted)}
+/* principles */
+.princ{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.princ li{padding:4px 0}
+.princ b{color:var(--yellow)}
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:12px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--yellow);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:16px;margin:0}
+/* contact */
+.contact{text-align:center}
+.contact p{max-width:560px;margin:0 auto 22px}
+form{max-width:520px;margin:0 auto;text-align:start;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--cream);border:2px solid transparent;border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--yellow);outline:none}
+.hint{font-size:14px;color:var(--muted);font-weight:400}
+iframe.tally{border:0;display:block;margin-top:8px}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:15px}
+footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+footer a.from{flex-direction:column;gap:8px;padding:8px;text-decoration:none}
+footer a.from img{height:56px;width:auto;display:block}
+/* desktop */
+@media (min-width:760px){
+  .ctas{flex-direction:row;max-width:none;justify-content:center}
+  .ctas .btn{min-width:230px}
+  .pains,.cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:22px}
+  .princ{grid-template-columns:1fr 1fr;gap:12px 32px}
+  section{padding:88px 0}
+}
+.privacy{padding:48px 0 24px}
+.privacy .wrap{max-width:720px}
+.privacy h1{font-size:clamp(30px,6vw,42px);color:var(--yellow);margin:0 0 8px;line-height:1.2}
+.privacy h2{font-size:22px;margin:32px 0 8px}
+.privacy p,.privacy ul{margin:0 0 12px}
+.privacy ul{padding-inline-start:22px}
+.privacy li{margin-bottom:6px}
+.privacy .updated{color:var(--muted);font-size:15px;margin-top:32px}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<main id="main" class="privacy">
+  <div class="wrap">
+    <h1>מדיניות פרטיות</h1>
+    <p>שירנסקי.ai</p>
+
+    <h2>מי אחראי על המידע</h2>
+    <p>שירן שורק, שירנסקי.ai, חיפה. ליצירת קשר: <a href="https://wa.me/972544714766">וואטסאפ 0544714766</a>.</p>
+
+    <h2>איזה מידע נאסף</h2>
+    <p>מה שאתם כותבים בטופס הפנייה: שם, סוג העסק, מספר עובדים, טלפון, ומה גוזל לכם זמן. האתר עצמו לא משתמש בעוגיות ולא עוקב אחרי הגלישה שלכם.</p>
+
+    <h2>למה</h2>
+    <p>רק כדי לחזור אליכם בעניין הפנייה ולתאם שיחת היכרות. המידע לא משמש לפרסום ולא נמכר לאף אחד.</p>
+
+    <h2>חובה למסור?</h2>
+    <p>אין חובה חוקית. בלי שם וטלפון לא אוכל לחזור אליכם.</p>
+
+    <h2>איפה המידע נשמר</h2>
+    <ul>
+      <li><b>Tally:</b> הטופס עצמו.</li>
+      <li><b>גוגל שיטס:</b> רשימת הפניות.</li>
+      <li><b>שרת אוטומציה ושירות ntfy:</b> שולחים לי התראה לטלפון.</li>
+    </ul>
+
+    <h2>כמה זמן</h2>
+    <p>עד שנתיים מהפנייה האחרונה, או פחות אם תבקשו.</p>
+
+    <h2>הזכויות שלכם</h2>
+    <p>לראות את המידע שנשמר עליכם, לבקש לתקן אותו או למחוק אותו. פונים בוואטסאפ, ואני מטפל תוך 30 יום.</p>
+
+    <p class="updated">עודכן: דצמבר 2026</p>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap"><a href="./">לעמוד הראשי</a><br><a href="https://shiranski.com/" class="from"><span>מבית</span><img src="shiranski-mearech.png" alt="שירנסקי מארח" width="70" height="56" loading="lazy" decoding="async"></a></div>
+</footer>
+</body>
+</html>
