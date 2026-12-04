@@ -13,6 +13,7 @@
 - [שפים, קייטרינג ואירועים](https://ai.shiranski.com/chefs): פניות, שאלון לאירוע, הצעות מחיר, יומן וזמינות, עלות ורווח לאירוע, קבלות, רשימות קניות
 - [מדיניות פרטיות](https://ai.shiranski.com/privacy)
 - [הצהרת נגישות](https://ai.shiranski.com/accessibility)
+- [תנאי שימוש](https://ai.shiranski.com/terms)
 
 ## עקרונות
 

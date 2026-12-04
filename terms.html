@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>תנאי שימוש | שירנסקי.ai</title>
+<meta name="description" content="תנאי השימוש באתר שירנסקי.ai: מה האתר, מה הוא לא, סודיות, אחריות וקניין רוחני.">
+<link rel="canonical" href="https://ai.shiranski.com/terms">
+<meta name="theme-color" content="#1E1617">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="fonts/heebo-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(fonts/rubik-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(fonts/rubik-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{
+  --ink:#1E1617;--ink-2:#2A2021;--ink-3:#3A2F30;--cream:#F6F1EA;--muted:#B9AEA6;--yellow:#FFC933;--line:#3A2F30;
+  --radius:14px;--max:1080px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:dark}
+section{scroll-margin-top:16px}
+h1,h2{text-wrap:balance}
+a,button,summary,.tab{touch-action:manipulation;-webkit-tap-highlight-color:transparent}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important;animation:none!important}}
+body{margin:0;background:var(--ink);color:var(--cream);font-family:Rubik,system-ui,sans-serif;font-size:17px;line-height:1.6}
+a{color:var(--yellow)}
+:focus-visible{outline:3px solid var(--yellow);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 20px}
+.skip{position:absolute;inset-inline-start:-9999px;top:8px;background:var(--yellow);color:var(--ink);padding:10px 14px;border-radius:8px;z-index:10}
+.skip:focus{inset-inline-start:8px}
+section{padding:64px 0;border-bottom:1px solid var(--line)}
+h1,h2,h3{line-height:1.2;margin:0}
+h2{font-size:clamp(26px,5vw,36px);color:var(--yellow);margin-bottom:24px}
+h3{font-size:19px;margin:28px 0 10px}
+p{margin:0 0 14px}
+/* hero */
+.hero{padding:24px 0 56px;text-align:center}
+.hero .logo{width:min(250px,64vw);height:auto;display:block;margin:0 auto 18px}
+@media (max-height:700px) and (max-width:500px){.hero .logo{width:min(190px,50vw)}.hero .sub{margin:8px 0 14px}.hero .lead{margin-bottom:18px;font-size:16px}}
+.hero h1{font-weight:400;color:var(--yellow);font-size:clamp(38px,10vw,64px);line-height:1.1}
+.hero h1 .en{display:block;direction:ltr}
+.hero .sub{font-size:clamp(19px,4.4vw,24px);margin:12px 0 22px}
+.hero .lead{max-width:640px;margin:0 auto 26px;text-align:start}
+.ctas{display:flex;flex-direction:column;gap:12px;max-width:420px;margin:0 auto}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:12px 20px;border-radius:var(--radius);font-weight:700;font-size:18px;text-decoration:none;border:2px solid var(--yellow);cursor:pointer;font-family:inherit;transition:transform .15s,background-color .15s}
+.btn-primary{background:var(--yellow);color:var(--ink)}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{background:transparent;color:var(--yellow)}
+.btn-ghost:hover{background:rgba(255,201,51,.08)}
+.btn svg{width:22px;height:22px;flex:none}
+/* tabs */
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:18px}
+.tab{min-height:44px;padding:8px 16px;border-radius:999px;border:1px solid var(--ink-3);background:var(--ink-2);color:var(--cream);font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.tab[aria-selected="true"]{background:var(--yellow);color:var(--ink);border-color:var(--yellow)}
+.panel[hidden]{display:none}
+.pains{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.pains li{background:var(--ink-2);border-radius:var(--radius);padding:16px 18px;border-inline-start:4px solid var(--yellow)}
+/* steps */
+.steps{list-style:none;margin:0;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:40px 1fr;gap:12px;align-items:start}
+.steps li::before{content:counter(s);width:40px;height:40px;border-radius:50%;background:var(--yellow);color:var(--ink);font-weight:700;display:flex;align-items:center;justify-content:center}
+.steps b{display:block}
+.alt{margin-top:20px;background:var(--ink-2);border-radius:var(--radius);padding:16px 18px}
+/* cards */
+.cards{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.cards li{background:var(--ink-2);border-radius:var(--radius);padding:16px 18px}
+.cards b{display:block;color:var(--yellow);margin-bottom:2px}
+/* video */
+.video{position:relative;border-radius:var(--radius);overflow:hidden;background:var(--ink-2);aspect-ratio:16/9;margin-top:8px}
+.video video{width:100%;height:100%;display:block;object-fit:cover}
+/* about */
+.about p{max-width:680px}
+.about .alice{color:var(--muted)}
+/* principles */
+.princ{list-style:none;margin:0;padding:0;display:grid;gap:10px}
+.princ li{padding:4px 0}
+.princ b{color:var(--yellow)}
+/* faq */
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;padding:18px 0;font-weight:700;font-size:18px;display:flex;justify-content:space-between;gap:12px;min-height:44px}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--yellow);font-size:24px;line-height:1}
+.faq details[open] summary::after{content:"−"}
+.faq details p{padding-bottom:16px;margin:0}
+/* contact */
+.contact{text-align:center}
+.contact p{max-width:560px;margin:0 auto 22px}
+form{max-width:520px;margin:0 auto;text-align:start;display:grid;gap:14px}
+label{display:grid;gap:6px;font-weight:700;font-size:16px}
+input,select,textarea{font:inherit;font-weight:400;color:var(--ink);background:var(--cream);border:2px solid transparent;border-radius:10px;padding:12px 14px;min-height:50px;width:100%}
+textarea{min-height:96px;resize:vertical}
+input:focus,select:focus,textarea:focus{border-color:var(--yellow);outline:none}
+.hint{font-size:14px;color:var(--muted);font-weight:400}
+iframe.tally{border:0;display:block;margin-top:8px}
+footer{padding:28px 0 40px;text-align:center;color:var(--muted);font-size:15px}
+footer a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:0 8px}
+footer a.from{flex-direction:column;gap:8px;padding:8px;text-decoration:none}
+footer a.from img{height:56px;width:auto;display:block}
+/* desktop */
+@media (min-width:760px){
+  .ctas{flex-direction:row;max-width:none;justify-content:center}
+  .ctas .btn{min-width:230px}
+  .pains,.cards{grid-template-columns:1fr 1fr}
+  .steps{grid-template-columns:1fr 1fr;gap:22px}
+  .princ{grid-template-columns:1fr 1fr;gap:12px 32px}
+  section{padding:88px 0}
+}
+.privacy{padding:48px 0 24px}
+.privacy .wrap{max-width:720px}
+.privacy h1{font-size:clamp(30px,6vw,42px);color:var(--yellow);margin:0 0 8px;line-height:1.2}
+.privacy h2{font-size:22px;margin:32px 0 8px}
+.privacy p,.privacy ul{margin:0 0 12px}
+.privacy ul{padding-inline-start:22px}
+.privacy li{margin-bottom:6px}
+.privacy .updated{color:var(--muted);font-size:15px;margin-top:32px}
+/* topbar */
+.topbar{position:sticky;top:0;z-index:20;background:rgba(30,22,23,.86);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;gap:12px;min-height:64px}
+.brand{color:var(--yellow);font-weight:700;font-size:21px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;white-space:nowrap}
+.nav-desk{display:none;flex:1}
+.nav-desk ul,.nav-mob ul{list-style:none;margin:0;padding:0}
+.nav-desk ul{display:flex;gap:4px;justify-content:center}
+.nav-desk a,.nav-mob a{color:var(--cream);text-decoration:none;display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:10px}
+.nav-desk a:hover,.nav-mob a:hover{background:rgba(255,201,51,.08);color:var(--yellow)}
+.bar-actions{display:flex;align-items:center;gap:8px;margin-inline-start:auto}
+.icon-btn{width:44px;height:44px;display:inline-flex;align-items:center;justify-content:center;border-radius:12px;border:1px solid var(--ink-3);background:transparent;color:var(--yellow);cursor:pointer}
+.icon-btn:hover{background:rgba(255,201,51,.08)}
+.icon-btn svg{width:22px;height:22px}
+.btn-sm{min-height:44px;padding:8px 14px;font-size:16px}
+.menu-btn path{transition:transform .2s ease,opacity .2s ease;transform-origin:center;transform-box:fill-box}
+.menu-btn[aria-expanded="true"] .l1{transform:translateY(5px) rotate(45deg)}
+.menu-btn[aria-expanded="true"] .l2{opacity:0}
+.menu-btn[aria-expanded="true"] .l3{transform:translateY(-5px) rotate(-45deg)}
+.nav-mob{border-top:1px solid var(--line);padding:8px 0 14px}
+.nav-mob ul{display:grid;gap:2px}
+section[id]{scroll-margin-top:72px}
+@media (max-width:420px){.bar-actions .icon-btn:not(.menu-btn){display:none}}
+@media (min-width:960px){.nav-desk{display:block}.menu-btn,.nav-mob{display:none!important}.bar-actions{margin-inline-start:0}}
+/* footer */
+.site-foot{padding:48px 0 28px;text-align:start;color:var(--muted);font-size:15px;border-top:1px solid var(--line)}
+.foot-grid{display:grid;gap:32px}
+.foot-brand{color:var(--yellow);font-weight:700;font-size:22px;margin:0}
+.foot-tag{margin:0 0 10px;color:var(--cream)}
+.site-foot h2{font-size:16px;color:var(--cream);margin:0 0 8px}
+.site-foot ul{list-style:none;margin:0;padding:0}
+.site-foot a{color:var(--muted);display:inline-flex;align-items:center;min-height:44px;padding:0;text-decoration:none}
+.site-foot a:hover{color:var(--yellow)}
+.foot-note{margin-top:6px}
+.ph{margin-right:.35em}
+.foot-bottom{display:flex;flex-direction:column;align-items:center;gap:6px;margin-top:28px;padding-top:18px;border-top:1px solid var(--line);text-align:center}
+.foot-bottom p{margin:0}
+.foot-bottom a{padding:0 4px}
+.site-foot a.from{flex-direction:column;gap:8px;padding:8px}
+.site-foot a.from img{height:56px;width:auto;display:block}
+@media (min-width:760px){.foot-grid{grid-template-columns:1.4fr 1fr 1fr;gap:40px}}
+.ph{margin-right:.35em}
+/* house style: same family as shiranski.com */
+@font-face{font-family:"Frank Ruhl Libre";font-weight:300;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-300-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:400;font-display:swap;src:url(fonts/frank-ruhl-libre-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:300;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:"Frank Ruhl Libre";font-weight:400;font-display:swap;src:url(fonts/frank-ruhl-libre-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+:root{--ink:#1E1617;--ink-2:#2A2021;--ink-3:#3A2F30;--cream:#F6F1EA;--muted:#B9AEA6;--line:#3A2F30;--serif:"Frank Ruhl Libre",Georgia,serif}
+body{background:var(--ink)}
+main>section:nth-of-type(odd):not(.hero){background:var(--ink-2)}
+section{border-bottom:0}
+h2{font-family:var(--serif);font-weight:300;color:var(--cream);font-size:clamp(32px,6.4vw,46px);letter-spacing:0;text-align:center;margin-bottom:32px}
+.duo h2{text-align:start}
+.hero h1{font-family:var(--serif);font-weight:400;color:var(--cream);font-size:clamp(40px,10vw,66px)}
+.hero .kicker{display:flex;align-items:center;justify-content:center;gap:12px;color:var(--muted);font-size:15px;margin:0 0 10px}
+.hero .kicker::before,.hero .kicker::after{content:"";width:28px;height:1px;background:var(--muted);opacity:.6}
+.btn{border-radius:999px;font-weight:500;font-size:17px;border-width:1px}
+.btn-primary{background:transparent;color:var(--cream);border-color:rgba(245,239,229,.7)}
+.btn-primary:hover{background:var(--cream);color:var(--ink);transform:none}
+.text-link{color:var(--cream);font-weight:500;text-decoration:underline;text-decoration-color:rgba(245,239,229,.5);text-underline-offset:6px;display:inline-flex;align-items:center;min-height:44px;justify-content:center}
+.text-link:hover{text-decoration-color:var(--yellow);color:var(--yellow)}
+.ctas{align-items:center}
+.tab{background:transparent;border-color:var(--ink-3)}
+.tab[aria-selected="true"]{background:transparent;color:var(--yellow);border-color:var(--yellow)}
+.pains li{background:transparent;border-radius:0;border-inline-start:0;border-bottom:1px solid var(--line);padding:16px 0}
+.steps li::before{background:none;width:auto;height:auto;border-radius:0;color:var(--yellow);font-family:var(--serif);font-weight:300;font-size:48px;line-height:1}
+.steps li{grid-template-columns:44px 1fr}
+.cards li{background:transparent;border-radius:0;border-top:1px solid var(--line);padding:16px 0}
+.cards b{color:var(--cream)}
+.princ b{color:var(--cream)}
+.alt{background:transparent;border:1px solid var(--line)}
+.faq summary::after{color:var(--muted);font-weight:300}
+.video{border-radius:10px}
+.topbar{background:rgba(30,22,23,.88)}
+.brand{font-family:var(--serif);font-weight:400;font-size:24px;color:var(--cream)}
+.brand .ai{color:var(--yellow)}
+.nav-desk a{font-weight:500;font-size:16px}
+.wa-float{position:fixed;inset-inline-end:20px;bottom:20px;z-index:15;width:56px;height:56px;border-radius:50%;background:#128C7E;color:#fff;display:flex;align-items:center;justify-content:center;box-shadow:0 6px 20px rgba(0,0,0,.35)}
+.wa-float svg{width:28px;height:28px}
+.wa-float:hover{background:#0f7a6e}
+.site-foot{background:var(--ink-2);text-align:start}
+.foot-brand{font-family:var(--serif);font-weight:400;font-size:28px;color:var(--cream)}
+.foot-brand .ai{color:var(--yellow)}
+.foot-tag{color:var(--muted)}
+.site-foot h2{font-family:inherit;font-weight:500;font-size:16px;color:var(--muted);text-align:start;margin:0 0 6px}
+.site-foot .foot-col a{color:var(--cream)}
+.foot-bottom{flex-direction:column;gap:10px}
+@media (min-width:760px){.foot-bottom{flex-direction:row;justify-content:space-between;align-items:center;text-align:start}}
+@media (max-width:500px){.hero .logo{width:min(150px,42vw);margin-bottom:12px}.hero .kicker{margin-bottom:6px}.hero h1{font-size:clamp(36px,10vw,48px)}}
+@media (min-width:501px) and (max-height:820px){.hero .logo{width:180px;margin-bottom:12px}}
+.wa-float{transition:opacity .2s ease,transform .2s ease}
+.wa-float.off{opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
+@media (prefers-reduced-transparency:reduce){.topbar{background:var(--ink)}}
+@font-face{font-family:Heebo;font-weight:300;font-display:swap;src:url(fonts/heebo-hebrew-300-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:300;font-display:swap;src:url(fonts/heebo-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-hebrew-500-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+/* font: Heebo everywhere (החלטת שירן, 4.12.2026) */
+:root{--serif:Heebo,system-ui,sans-serif}
+body{font-family:Heebo,system-ui,sans-serif}
+h2{font-weight:300}
+.hero h1{font-weight:300}
+.brand,.foot-brand{font-weight:500}
+.steps li::before{font-weight:300}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="topbar">
+  <div class="wrap bar">
+    <a class="brand" href="./" aria-label="שירנסקי.ai, לעמוד הראשי"><span translate="no">שירנסקי<span class="ai">.ai</span></span></a>
+    <nav class="nav-desk" aria-label="ניווט ראשי"><ul><li><a href="./#about">מי אני</a></li><li><a href="restaurants">מסעדות ובתי קפה</a></li><li><a href="chefs">שפים ואירועים</a></li><li><a href="./#how">איך זה עובד</a></li><li><a href="./#faq">שאלות נפוצות</a></li></ul></nav>
+    <div class="bar-actions">
+      <a class="btn btn-primary btn-sm open-lead" href="https://tally.so/r/lad1NN">השאירו פרטים</a>
+      <button type="button" class="icon-btn menu-btn" aria-expanded="false" aria-controls="mnav" aria-label="תפריט"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path class="l1" d="M4 7h16"/><path class="l2" d="M4 12h16"/><path class="l3" d="M4 17h16"/></svg></button>
+    </div>
+  </div>
+  <nav id="mnav" class="nav-mob" aria-label="ניווט ראשי" hidden>
+    <ul class="wrap"><li><a href="./#about">מי אני</a></li><li><a href="restaurants">מסעדות ובתי קפה</a></li><li><a href="chefs">שפים ואירועים</a></li><li><a href="./#how">איך זה עובד</a></li><li><a href="./#faq">שאלות נפוצות</a></li><li><a href="tel:+972544714766">טלפון:<span class="ph" dir="ltr">0544714766</span></a></li></ul>
+  </nav>
+</header>
+<main id="main" class="privacy">
+  <div class="wrap">
+    <h1>תנאי שימוש</h1>
+    <p>שירנסקי.ai</p>
+
+    <h2>מי מפעיל את האתר</h2>
+    <p>אני שירן שורק, עוסק יחיד מחיפה, ואני מפעיל את האתר ai.shiranski.com, שנקרא גם שירנסקי.ai. אני מלווה ומטמיע כלי בינה מלאכותית (ai) ותהליכים אוטומטיים לעסקי אוכל: מסעדות, ברים, בתי קפה, קייטרינג ושפים. לפניות: <a href="https://wa.me/972544714766">וואטסאפ 0544714766</a>.</p>
+
+    <h2>הסכמה לתנאים</h2>
+    <p>הגלישה באתר והשארת פרטים בו כפופות לתנאים האלה. אם אתם לא מסכימים להם, אנא אל תשתמשו באתר.</p>
+
+    <h2>מה האתר הזה</h2>
+    <p>האתר מציג מידע כללי על השירות שלי, ומאפשר לפנות אליי בטופס ובשאלון הכנה. אין בו מכירה, אין בו תשלום ואין בו הרשמה. האתר אינו הצעה מחייבת ואינו התקשרות. התקשרות למתן שירות נעשית רק בהסכם נפרד, במעמד חתימה. השארת פרטים נעשית מרצון, ואינה מחייבת אף צד.</p>
+
+    <h2>המידע באתר וכלי ai</h2>
+    <p>המידע באתר הוא מידע כללי. אני משתדל שיהיה מדויק ועדכני, אבל ייתכנו בו טעויות או השמטות. כלי ai ותהליכים אוטומטיים הם כלי עזר, ולא תחליף לייעוץ מקצועי, למשל חשבונאי, משפטי או מיסויי. כלים כאלה יכולים לטעות. בעסקי אוכל, מידע על אלרגנים, כשרות, מחירים, מע״מ ומיסים צריך תמיד בדיקה של אדם לפני שמשתמשים בו.</p>
+
+    <h2>סודיות</h2>
+    <p>מידע עסקי שתמסרו בפנייה או בשאלון ישמש רק כדי להכין את השיחה ואת ההצעה. הוא לא משמש לאימון מודלים ולא נמסר לאף אחד אחר. אפשר לחתום איתי על הסכם סודיות כבר לפני השיחה הראשונה.</p>
+
+    <h2>כללי שימוש</h2>
+    <p>אין להעתיק, להפיץ או לעשות שימוש מסחרי בתכני האתר בלי אישור ממני בכתב, חוץ משימוש אישי הוגן לפי החוק. אין לפגוע בפעילות האתר או באבטחה שלו, אין להעלות אליו קוד מזיק, ואין לסרוק או להעתיק ממנו תכנים בכלים אוטומטיים בלי אישור. קריאה של מנועי חיפוש ומנועי ai לצורך הצגת האתר בתוצאות מותרת.</p>
+
+    <h2>קניין רוחני</h2>
+    <p>הטקסטים, התמונות, הלוגו והעיצוב באתר שייכים לי או לבעלי זכויות שנתנו לי רשות. הגלישה באתר לא נותנת רישיון להשתמש בהם.</p>
+
+    <h2>קישורים לאתרים אחרים</h2>
+    <p>באתר יש קישורים לשירותים שאינם שלי, כמו Tally, וואטסאפ והאתר של שירנסקי מארח. הם שם לנוחות בלבד. אין לי שליטה על התוכן שלהם, והשימוש בהם כפוף לתנאים שלהם.</p>
+
+    <h2>פרטיות</h2>
+    <p>איך אני מטפל במידע שנמסר בטופס ובשאלון מוסבר ב<a href="privacy">מדיניות הפרטיות</a>: מה נאסף, למה, איפה הוא נשמר, ואיך מבקשים לראות, לתקן או למחוק אותו.</p>
+
+    <h2>הגבלת אחריות</h2>
+    <p>השימוש באתר וההסתמכות על המידע שבו הם באחריותכם. אני לא מתחייב שהאתר יהיה זמין תמיד ובלי תקלות. אני לא אחראי לנזק עקיף או תוצאתי שנגרם מהשימוש באתר או מהסתמכות על המידע שבו. אין בסעיף הזה פטור מאחריות לנזק גוף או למעשה בזדון, ואין בו כדי לגרוע מזכויות שהחוק לא מאפשר לוותר עליהן.</p>
+
+    <h2>שינויים בתנאים</h2>
+    <p>אני יכול לעדכן את התנאים מדי פעם. הנוסח המעודכן יפורסם כאן עם תאריך העדכון.</p>
+
+    <h2>דין וסמכות שיפוט</h2>
+    <p>על התנאים ועל השימוש באתר חלים דיני מדינת ישראל. סמכות השיפוט הבלעדית נתונה לבתי המשפט המוסמכים בחיפה.</p>
+
+    <h2>נגישות</h2>
+    <p>הצהרת הנגישות מפורסמת ב<a href="accessibility">דף נפרד</a>.</p>
+
+    <p class="updated">עודכן: 4 בדצמבר 2026</p>
+  </div>
+</main>
+
+<footer class="site-foot">
+  <div class="wrap foot-grid">
+    <div class="foot-about">
+      <p class="foot-brand" translate="no">שירנסקי<span class="ai">.ai</span></p>
+      <p class="foot-tag">ai לעולם הקולינרי</p>
+      <p>שירן שורק, שף פרטי מחיפה. מטמיע מערכות ותהליכי בינה מלאכותית למסעדות, לבתי קפה, לברים ולעסקי אוכל. אותה שיטה שמריצה את העסק שלי כל יום.</p>
+    </div>
+    <div class="foot-col">
+      <h2>יצירת קשר</h2>
+      <ul>
+        <li><a href="https://wa.me/972544714766?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%99%D7%A8%D7%9F%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%99%D7%A8%D7%A0%D7%A1%D7%A7%D7%99.ai" target="_blank" rel="noopener">וואטסאפ:<span class="ph" dir="ltr">0544714766</span></a></li>
+        <li><a href="tel:+972544714766">טלפון:<span class="ph" dir="ltr">0544714766</span></a></li>
+        <li><a class="open-lead" href="https://tally.so/r/lad1NN">השאירו פרטים ואחזור אליכם</a></li>
+      </ul>
+    </div>
+    <nav class="foot-col" aria-label="ניווט בתחתית">
+      <h2>באתר</h2>
+      <ul><li><a href="./#about">מי אני</a></li><li><a href="restaurants">מסעדות ובתי קפה</a></li><li><a href="chefs">שפים ואירועים</a></li><li><a href="./#how">איך זה עובד</a></li><li><a href="./#faq">שאלות נפוצות</a></li><li><a href="./privacy">פרטיות</a></li><li><a href="./terms">תנאי שימוש</a></li><li><a href="./accessibility">הצהרת נגישות</a></li></ul>
+    </nav>
+  </div>
+  <div class="wrap foot-bottom">
+    <p>שיחות היכרות בזום או אצלכם</p>
+    <a href="https://shiranski.com/" class="from"><span>מבית</span><img src="shiranski-mearech.png" alt="שירנסקי מארח" width="70" height="56" loading="lazy" decoding="async"></a>
+    <p>© 2026 שירנסקי.ai · עודכן: דצמבר 2026</p>
+  </div>
+</footer>
+<a class="wa-float" href="https://wa.me/972544714766?text=%D7%94%D7%99%D7%99%20%D7%A9%D7%99%D7%A8%D7%9F%2C%20%D7%94%D7%92%D7%A2%D7%AA%D7%99%20%D7%9E%D7%94%D7%90%D7%AA%D7%A8%20%D7%A9%D7%99%D7%A8%D7%A0%D7%A1%D7%A7%D7%99.ai" target="_blank" rel="noopener" aria-label="וואטסאפ, נפתח בחלון חדש"><svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8s-.4-.1-.6.1-.7.8-.8 1-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3a.5.5 0 0 0 0-.5l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.2 2.2 2.2 0 0 0 .1-1.2c0-.1-.2-.2-.4-.3z"/></svg></a>
+<script>
+var mb=document.querySelector('.menu-btn'),mn=document.getElementById('mnav');
+if(mb){mb.addEventListener('click',function(){var o=mb.getAttribute('aria-expanded')==='true';mb.setAttribute('aria-expanded',!o);mn.hidden=o;});
+mn.addEventListener('click',function(e){if(e.target.closest('a')){mb.setAttribute('aria-expanded','false');mn.hidden=true;}});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!mn.hidden){mb.setAttribute('aria-expanded','false');mn.hidden=true;mb.focus();}});}
+</script>
+</body>
+</html>
