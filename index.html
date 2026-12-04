@@ -19,7 +19,7 @@
 <meta name="theme-color" content="#1E1617">
 <link rel="icon" type="image/png" href="favicon.png">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<link rel="preload" href="fonts/rubik-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/heebo-hebrew-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <style>
 @font-face{font-family:Rubik;font-weight:400;font-display:swap;src:url(fonts/rubik-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
 @font-face{font-family:Rubik;font-weight:700;font-display:swap;src:url(fonts/rubik-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
@@ -227,6 +227,22 @@ h2{font-family:var(--serif);font-weight:300;color:var(--cream);font-size:clamp(3
 .wa-float{transition:opacity .2s ease,transform .2s ease}
 .wa-float.off{opacity:0;transform:translateY(12px);pointer-events:none;visibility:hidden}
 @media (prefers-reduced-transparency:reduce){.topbar{background:var(--ink)}}
+@font-face{font-family:Heebo;font-weight:300;font-display:swap;src:url(fonts/heebo-hebrew-300-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:300;font-display:swap;src:url(fonts/heebo-latin-300-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-hebrew-400-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:400;font-display:swap;src:url(fonts/heebo-latin-400-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-hebrew-500-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:500;font-display:swap;src:url(fonts/heebo-latin-500-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-hebrew-700-normal.woff2) format("woff2");unicode-range:U+0307-0308,U+0590-05FF,U+200C-2010,U+20AA,U+25CC,U+FB1D-FB4F}
+@font-face{font-family:Heebo;font-weight:700;font-display:swap;src:url(fonts/heebo-latin-700-normal.woff2) format("woff2");unicode-range:U+0000-00FF,U+2000-206F,U+20AC,U+2122,U+2212}
+/* font: Heebo everywhere (החלטת שירן, 4.12.2026) */
+:root{--serif:Heebo,system-ui,sans-serif}
+body{font-family:Heebo,system-ui,sans-serif}
+h2{font-weight:300}
+.hero h1{font-weight:300}
+.brand,.foot-brand{font-weight:500}
+.steps li::before{font-weight:300}
+@media (min-width:760px){.cards{column-gap:40px}}
 </style>
 <script type="application/ld+json">
 {"@context":"https://schema.org","@graph":[
@@ -351,6 +367,12 @@ h2{font-family:var(--serif);font-weight:300;color:var(--cream);font-size:clamp(3
         <li><b>תשובות לביקורות</b>טיוטה בקול של המקום, ואתם מאשרים</li>
         <li><b>נהלים לעובד חדש</b>חוברת נהלים חיה, ועוזר שעונה לצוות על שאלות</li>
         <li><b>אירועים פרטיים במסעדה</b>קליטה, הצעה ותיאום</li>
+        <li><b>תוכן בקול שלכם</b>פוסטים ותגובות שנשמעים כמוכם</li>
+        <li><b>ממשק ניהול אחד</b>כל מה שכאן, במסך אחד</li>
+        <li><b>אתר ומערך שיווק</b>אתר שמביא פניות, ותוכן לרשתות שיוצא בזמן ובקול שלכם</li>
+        <li><b>נראות בגוגל ובמנועי ai</b>בודקים מה גוגל, ChatGPT וג'מיני עונים כששואלים עליכם, ומתקנים את מה שחסר (SEO, GEO)</li>
+        <li><b>מחקר עסקי</b>מחקר עומק על השוק, המתחרים והלקוחות שלכם, ופילוח שמראה איפה כדאי להשקיע</li>
+    
       </ul>
     </div>
     <div class="panel" role="tabpanel" id="p4" aria-labelledby="t4" hidden>
@@ -362,16 +384,15 @@ h2{font-family:var(--serif);font-weight:300;color:var(--cream);font-size:clamp(3
         <li><b>עלות ורווח לאירוע</b>גיליון עם נוסחאות, ורואים מה נשאר</li>
         <li><b>קבלות</b>מצלמים, והקבלה מגיעה לתיקייה הנכונה ולהנהלת החשבונות</li>
         <li><b>רשימת קניות</b>מתוך התפריט המאושר, לפי ספק</li>
+        <li><b>תוכן בקול שלכם</b>פוסטים ותגובות שנשמעים כמוכם</li>
+        <li><b>ממשק ניהול אחד</b>כל מה שכאן, במסך אחד</li>
+        <li><b>אתר ומערך שיווק</b>אתר שמביא פניות, ותוכן לרשתות שיוצא בזמן ובקול שלכם</li>
+        <li><b>נראות בגוגל ובמנועי ai</b>בודקים מה גוגל, ChatGPT וג'מיני עונים כששואלים עליכם, ומתקנים את מה שחסר (SEO, GEO)</li>
+        <li><b>מחקר עסקי</b>מחקר עומק על השוק, המתחרים והלקוחות שלכם, ופילוח שמראה איפה כדאי להשקיע</li>
+    
       </ul>
     </div>
-    <h3>לכולם</h3>
-    <ul class="cards">
-      <li><b>תוכן בקול שלכם</b>פוסטים ותגובות שנשמעים כמוכם</li>
-      <li><b>ממשק ניהול אחד</b>כל מה שלמעלה, במסך אחד</li>
-      <li><b>אתר ומערך שיווק</b>אתר שמביא פניות, ותוכן לרשתות שיוצא בזמן ובקול שלכם</li>
-      <li><b>נראות בגוגל ובמנועי ai</b>בודקים מה גוגל, ChatGPT וג'מיני עונים כששואלים עליכם, ומתקנים את מה שחסר (SEO, GEO)</li>
-      <li><b>מחקר עסקי</b>מחקר עומק על השוק, המתחרים והלקוחות שלכם, ופילוח שמראה איפה כדאי להשקיע</li>
-    </ul>
+
   </div>
 </section>
 
